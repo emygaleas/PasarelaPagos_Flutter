@@ -251,6 +251,7 @@ Además, se comprobó que la aplicación permite registrar transacciones simulad
 
 ### Video de la app instalada en el celular
 
+https://github.com/user-attachments/assets/17d9d1e6-12e2-4758-b3ae-77e2f71382da
 
 ---
 
